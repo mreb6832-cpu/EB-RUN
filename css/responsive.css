@@ -1,0 +1,355 @@
+
+/* ==========================================
+   EB RUN — RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1100px) {
+  .section {
+    padding: 90px 6%;
+  }
+
+  .navbar {
+    padding: 0 6%;
+  }
+
+  .hero {
+    padding: 80px 6%;
+    gap: 30px;
+  }
+
+  .hero h1 {
+    font-size: 65px;
+  }
+
+  .orbit-one {
+    width: 420px;
+    height: 420px;
+  }
+
+  .orbit-two {
+    width: 340px;
+    height: 340px;
+  }
+
+  .tracking-section,
+  .coach-section,
+  .about-section {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-top: 70px;
+  }
+
+  .hero-content {
+    margin: auto;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-trust,
+  .hero-platform {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    min-height: 480px;
+  }
+
+  .activities-grid,
+  .community-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tracking-section,
+  .coach-section,
+  .music-section,
+  .about-section {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-content,
+  .coach-content,
+  .music-content,
+  .about-content {
+    text-align: center;
+  }
+
+  .tracking-content > p,
+  .coach-content > p,
+  .music-content > p,
+  .about-content > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .tracking-list {
+    display: inline-block;
+    text-align: left;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    height: 72px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    padding: 25px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    background: #10101b;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+    width: 100%;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+
+  .login-btn {
+    font-size: 12px;
+  }
+
+  .nav-actions .primary-btn {
+    padding: 10px 13px;
+    font-size: 11px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero {
+    padding: 65px 6% 40px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 12vw, 58px);
+    letter-spacing: -2.5px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-badge {
+    font-size: 9px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons a {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 420px;
+  }
+
+  .running-card {
+    padding: 20px;
+    max-width: 350px;
+  }
+
+  .orbit-one {
+    width: 350px;
+    height: 350px;
+  }
+
+  .orbit-two {
+    width: 285px;
+    height: 285px;
+  }
+
+  .floating-tag {
+    right: -3px;
+    bottom: 35px;
+  }
+
+  .platform-highlights {
+    margin: 0 6%;
+  }
+
+  .highlight-item {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 8px;
+    text-align: center;
+  }
+
+  .highlight-item strong {
+    font-size: 17px;
+  }
+
+  .section {
+    padding: 75px 6%;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2,
+  .tracking-content h2,
+  .about-content h2,
+  .coach-content h2,
+  .music-content h2 {
+    font-size: 34px;
+  }
+
+  .activities-grid,
+  .features-grid,
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-card {
+    min-height: 250px;
+  }
+
+  .feature-card {
+    min-height: auto;
+  }
+
+  .map-placeholder {
+    height: 230px;
+  }
+
+  .coach-visual {
+    min-height: 250px;
+  }
+
+  .coach-orbit {
+    width: 190px;
+    height: 190px;
+  }
+
+  .coach-symbol {
+    font-size: 75px;
+  }
+
+  .music-card {
+    padding: 17px;
+    gap: 12px;
+  }
+
+  .music-art {
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .statistics-card {
+    padding: 17px 10px;
+  }
+
+  .statistics-card h3 {
+    font-size: 15px;
+  }
+
+  .about-decoration {
+    min-height: 230px;
+  }
+
+  .about-ring {
+    width: 185px;
+    height: 185px;
+  }
+
+  .cta-section {
+    margin: 35px 5%;
+    padding: 60px 20px;
+  }
+
+  .cta-section h2 {
+    font-size: 40px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 6%;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .nav-actions .primary-btn {
+    display: none;
+  }
+
+  .running-card {
+    padding: 15px;
+  }
+
+  .stat-box strong {
+    font-size: 18px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cta-section h2 {
+    font-size: 34px;
+  }
+}
