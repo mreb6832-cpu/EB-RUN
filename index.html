@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EB RUN — Move. Connect. Achieve.</title>
+
+  <meta name="description" content="EB RUN is your free fitness companion. Track running, walking and cycling, connect with friends and achieve your fitness goals.">
+
+  <meta name="theme-color" content="#080810">
+  <meta name="application-name" content="EB RUN">
+
+  <!-- PWA CONFIGURATION -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="assets/logo/logo.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="EB RUN">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="background-glow"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+      <span class="logo-icon">E</span>
+      <span>EB<span class="purple"> RUN</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#activities">Activities</a>
+      <a href="#community">Community</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="login.html" class="login-btn">Log in</a>
+
+      <a href="signup.html" class="primary-btn nav-cta">
+        Get Started <span>↗</span>
+      </a>
+
+      <button id="installBtn" class="secondary-btn" hidden>
+        Install App
+      </button>
+    </div>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      ☰
+    </button>
+
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          <span class="status-dot"></span>
+          YOUR FITNESS. YOUR COMMUNITY.
+        </div>
+
+        <h1>
+          MOVE BEYOND
+          <span class="gradient-text">LIMITS.</span>
+        </h1>
+
+        <p class="hero-description">
+          Run further. Walk stronger. Ride faster.
+          Discover your potential with EB RUN,
+          your all-in-one fitness companion.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="signup.html" class="primary-btn">
+            Start Your Journey <span>→</span>
+          </a>
+
+          <a href="#features" class="secondary-btn">
+            Explore EB RUN
+          </a>
+
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-icon">✓</div>
+          <span>Free fitness platform for everyone.</span>
+        </div>
+
+        <div class="hero-platform">
+          <span>✦</span> WEB
+          <span>✦</span> MOBILE
+          <span>✦</span> PWA
+        </div>
+
+      </div>
+
+      <!-- HERO DASHBOARD PREVIEW -->
+      <div class="hero-visual">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="running-card">
+
+          <div class="card-header">
+
+            <div>
+              <span class="small-label">EB RUN EXPERIENCE</span>
+              <h3>Your next level.</h3>
+            </div>
+
+            <div class="live-indicator">
+              <span></span> READY
+            </div>
+
+          </div>
+
+          <div class="runner-art">
+
+            <div class="runner-circle">
+              <div class="runner-symbol">🏃</div>
+            </div>
+
+            <div class="runner-shadow"></div>
+
+          </div>
+
+          <div class="stats-grid">
+
+            <div class="stat-box">
+              <span class="stat-icon">📍</span>
+              <span class="small-label">DISTANCE</span>
+              <strong>5.00 <small>KM</small></strong>
+            </div>
+
+            <div class="stat-box">
+              <span class="stat-icon">⏱</span>
+              <span class="small-label">DURATION</span>
+              <strong>28:45</strong>
+            </div>
+
+            <div class="stat-box">
+              <span class="stat-icon">⚡</span>
+              <span class="small-label">AVG. PACE</span>
+              <strong>5:45 <small>/KM</small></strong>
+            </div>
+
+            <div class="stat-box">
+              <span class="stat-icon">🔥</span>
+              <span class="small-label">CALORIES</span>
+              <strong>320 <small>KCAL</small></strong>
+            </div>
+
+          </div>
+
+          <div class="card-footer">
+            <span>YOUR PERFORMANCE</span>
+            <span class="performance-text">KEEP MOVING ↗</span>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+
+          <p class="demo-note">
+            Illustrative statistics — not live tracking.
+          </p>
+
+        </div>
+
+        <div class="floating-tag">
+          <span>✦</span> RUN YOUR WORLD
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PLATFORM HIGHLIGHTS -->
+    <section class="platform-highlights">
+
+      <div class="highlight-item">
+        <strong>01</strong>
+        <span>TRACK YOUR ACTIVITY</span>
+      </div>
+
+      <div class="highlight-item">
+        <strong>02</strong>
+        <span>CONNECT WITH PEOPLE</span>
+      </div>
+
+      <div class="highlight-item">
+        <strong>03</strong>
+        <span>ACHIEVE YOUR GOALS</span>
+      </div>
+
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section class="section activities-section" id="activities">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">ONE PLATFORM. MANY POSSIBILITIES.</span>
+
+        <h2>
+          YOUR ACTIVITY.
+          <span class="gradient-text">YOUR WAY.</span>
+        </h2>
+
+        <p>
+          Choose how you move. EB RUN helps you track
+          your activities and understand your progress.
+        </p>
+
+      </div>
+
+      <div class="activities-grid">
+
+        <article class="activity-card">
+
+          <div class="activity-icon">🏃</div>
+
+          <span class="activity-number">01 / RUN</span>
+
+          <h3>Running</h3>
+
+          <p>
+            Track your running distance, pace, duration
+            and GPS route.
+          </p>
+
+          <a href="activity.html?type=running">
+            Explore Running <span>→</span>
+          </a>
+
+        </article>
+
+        <article class="activity-card">
+
+          <div class="activity-icon">🚶</div>
+
+          <span class="activity-number">02 / WALK</span>
+
+          <h3>Walking</h3>
+
+          <p>
+            Track your walks, daily distance,
+            movement and activity history.
+          </p>
+
+          <a href="activity.html?type=walking">
+            Explore Walking <span>→</span>
+          </a>
+
+        </article>
+
+        <article class="activity-card">
+
+          <div class="activity-icon">🚴</div>
+
+          <span class="activity-number">03 / RIDE</span>
+
+          <h3>Cycling</h3>
+
+          <p>
+            Monitor your cycling routes, distance,
+            duration and average speed.
+          </p>
+
+          <a href="activity.html?type=cycling">
+            Explore Cycling <span>→</span>
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- GPS TRACKING -->
+    <section class="section tracking-section">
+
+      <div class="tracking-content">
+
+        <span class="eyebrow">EXPLORE EVERY ROUTE</span>
+
+        <h2>
+          YOUR WORLD.
+          <span class="gradient-text">YOUR ROUTE.</span>
+        </h2>
+
+        <p>
+          Discover your surroundings with GPS activity
+          tracking and OpenStreetMap-powered route maps.
+          Follow your journey and save your completed activities.
+        </p>
+
+        <ul class="tracking-list">
+          <li>✓ GPS route tracking</li>
+          <li>✓ Live distance and duration</li>
+          <li>✓ Activity history</li>
+          <li>✓ OpenStreetMap integration</li>
+        </ul>
+
+        <a href="signup.html" class="primary-btn">
+          Start Exploring <span>→</span>
+        </a>
+
+      </div>
+
+      <div class="map-preview">
+
+        <div class="map-top">
+          <span>📍 ACTIVITY MAP</span>
+          <span class="map-status">GPS READY</span>
+        </div>
+
+        <div class="map-placeholder">
+          <div class="map-grid"></div>
+
+          <div class="map-route">
+            <span class="route-start">S</span>
+            <span class="route-end">F</span>
+          </div>
+
+          <div class="map-center">
+            <span>📍</span>
+            <p>Your next adventure</p>
+          </div>
+        </div>
+
+        <p class="map-note">
+          Map preview — live GPS will be available
+          inside the activity tracker.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- AUTOMATION -->
+    <section class="section automation-section" id="features">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">SMART FITNESS TECHNOLOGY</span>
+
+        <h2>
+          LESS MANUAL WORK.
+          <span class="gradient-text">MORE MOVEMENT.</span>
+        </h2>
+
+        <p>
+          Smart tools designed to simplify your
+          fitness experience.
+        </p>
+
+      </div>
+
+      <div class="features-grid">
+
+        <article class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Smart Tracking</h3>
+          <p>
+            Automatically calculate distance, time,
+            pace and activity statistics.
+          </p>
+          <span class="feature-number">01</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">⏸️</div>
+          <h3>Auto Pause</h3>
+          <p>
+            Optional automatic pause and resume
+            when movement stops or continues.
+          </p>
+          <span class="feature-number">02</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">💾</div>
+          <h3>Auto Save</h3>
+          <p>
+            Save completed activities and keep
+            your fitness history organized.
+          </p>
+          <span class="feature-number">03</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Smart Goals</h3>
+          <p>
+            Monitor personal goals and follow
+            your progress automatically.
+          </p>
+          <span class="feature-number">04</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🔔</div>
+          <h3>Smart Reminders</h3>
+          <p>
+            Optional reminders to help you
+            stay consistent with your activities.
+          </p>
+          <span class="feature-number">05</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Running Coach</h3>
+          <p>
+            Get personalized training guidance,
+            motivation and activity suggestions.
+          </p>
+          <span class="feature-number">06</span>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="section community-section" id="community">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">FITNESS IS BETTER TOGETHER</span>
+
+        <h2>
+          MOVE TOGETHER.
+          <span class="gradient-text">GROW TOGETHER.</span>
+        </h2>
+
+        <p>
+          Connect with other people, celebrate achievements
+          and discover new fitness challenges.
+        </p>
+
+      </div>
+
+      <div class="community-grid">
+
+        <article class="community-card">
+          <div class="community-icon">👥</div>
+          <h3>Friends</h3>
+          <p>
+            Connect with friends and follow
+            their fitness journeys.
+          </p>
+          <a href="friends.html">Discover Friends →</a>
+        </article>
+
+        <article class="community-card">
+          <div class="community-icon">🏆</div>
+          <h3>Leaderboards</h3>
+          <p>
+            Compare activity achievements
+            and celebrate progress.
+          </p>
+          <a href="leaderboard.html">View Rankings →</a>
+        </article>
+
+        <article class="community-card">
+          <div class="community-icon">🔥</div>
+          <h3>Challenges</h3>
+          <p>
+            Join fitness challenges and
+            work towards shared goals.
+          </p>
+          <a href="challenges.html">Explore Challenges →</a>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- AI COACH -->
+    <section class="section coach-section">
+
+      <div class="coach-visual">
+
+        <div class="coach-orbit">
+          <div class="coach-symbol">✦</div>
+        </div>
+
+        <div class="coach-tag">
+          EB RUN AI COACH
+        </div>
+
+      </div>
+
+      <div class="coach-content">
+
+        <span class="eyebrow">YOUR SMART FITNESS COMPANION</span>
+
+        <h2>
+          MEET YOUR
+          <span class="gradient-text">AI COACH.</span>
+        </h2>
+
+        <p>
+          Get helpful running advice, activity insights,
+          training ideas and motivation based on your
+          fitness goals and activity history.
+        </p>
+
+        <a href="coach.html" class="primary-btn">
+          Explore AI Coach <span>→</span>
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- MUSIC -->
+    <section class="section music-section">
+
+      <div class="music-content">
+
+        <span class="eyebrow">FIND YOUR RHYTHM</span>
+
+        <h2>
+          YOUR MUSIC.
+          <span class="gradient-text">YOUR MOMENT.</span>
+        </h2>
+
+        <p>
+          Access music controls during your activities
+          when supported by your device and music app.
+        </p>
+
+      </div>
+
+      <div class="music-card">
+
+        <div class="music-art">♫</div>
+
+        <div class="music-info">
+          <span class="small-label">MUSIC CONTROLS</span>
+          <h3>Stay in your rhythm.</h3>
+          <p>Compatible playback controls</p>
+        </div>
+
+        <div class="music-symbol">♪</div>
+
+      </div>
+
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="section statistics-section">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">UNDERSTAND YOUR JOURNEY</span>
+
+        <h2>
+          EVERY STEP
+          <span class="gradient-text">COUNTS.</span>
+        </h2>
+
+        <p>
+          Your activity history helps you understand
+          your progress over time.
+        </p>
+
+      </div>
+
+      <div class="statistics-grid">
+
+        <div class="statistics-card">
+          <span>📍</span>
+          <h3>Distance</h3>
+          <p>Review kilometres covered.</p>
+        </div>
+
+        <div class="statistics-card">
+          <span>⏱️</span>
+          <h3>Duration</h3>
+          <p>Understand your activity time.</p>
+        </div>
+
+        <div class="statistics-card">
+          <span>📈</span>
+          <h3>Progress</h3>
+          <p>Follow your personal improvements.</p>
+        </div>
+
+        <div class="statistics-card">
+          <span>🔥</span>
+          <h3>Consistency</h3>
+          <p>Build healthy activity habits.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+
+      <div class="about-content">
+
+        <span class="eyebrow">MORE THAN FITNESS</span>
+
+        <h2>
+          YOUR JOURNEY.
+          <span class="gradient-text">YOUR PACE.</span>
+        </h2>
+
+        <p>
+          EB RUN brings activity tracking, community,
+          smart technology and personal goals into
+          one free platform.
+        </p>
+
+        <a href="signup.html" class="primary-btn">
+          Join EB RUN <span>→</span>
+        </a>
+
+      </div>
+
+      <div class="about-decoration">
+        <div class="about-ring">
+          <span>EB</span>
+          <strong>RUN</strong>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="cta-section">
+
+      <span class="eyebrow">THE NEXT STEP STARTS HERE</span>
+
+      <h2>
+        READY TO
+        <span class="gradient-text">MOVE?</span>
+      </h2>
+
+      <p>
+        Start your fitness journey.
+        Connect with your community.
+        Achieve more with EB RUN.
+      </p>
+
+      <a href="signup.html" class="primary-btn">
+        Create Your Free Account <span>→</span>
+      </a>
+
+      <div class="free-note">
+        ✓ Free to use &nbsp; ✓ Web & Mobile &nbsp; ✓ Community
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="index.html" class="logo">
+      <span class="logo-icon">E</span>
+      <span>EB<span class="purple"> RUN</span></span>
+    </a>
+
+    <p>
+      © <span id="currentYear"></span>
+      EB RUN. All rights reserved.
+    </p>
+
+    <div class="footer-links">
+      <a href="login.html">Login</a>
+      <a href="signup.html">Join Us</a>
+      <a href="#about">About</a>
+    </div>
+
+    <a href="#home" class="back-top">
+      Back to top ↑
+    </a>
+
+  </footer>
+
+  <!-- MAIN JAVASCRIPT -->
+  <script>
+    // AUTOMATIC YEAR
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+    // MOBILE NAVIGATION
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuBtn.setAttribute("aria-expanded", isOpen);
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // PWA INSTALLATION
+    let deferredInstallPrompt = null;
+
+    const installBtn = document.getElementById("installBtn");
+
+    window.addEventListener("beforeinstallprompt", event => {
+      event.preventDefault();
+
+      deferredInstallPrompt = event;
+      installBtn.hidden = false;
+    });
+
+    installBtn.addEventListener("click", async () => {
+      if (!deferredInstallPrompt) return;
+
+      deferredInstallPrompt.prompt();
+
+      await deferredInstallPrompt.userChoice;
+
+      deferredInstallPrompt = null;
+      installBtn.hidden = true;
+    });
+
+    window.addEventListener("appinstalled", () => {
+      installBtn.hidden = true;
+      deferredInstallPrompt = null;
+    });
+
+    // SERVICE WORKER REGISTRATION
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .catch(error => {
+            console.error("Service Worker registration failed:", error);
+          });
+      });
+    }
+  </script>
+
+</body>
+</html>
