@@ -1,0 +1,26 @@
+
+{
+  "name": "eb-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EB RUN — Fitness, GPS tracking and social running platform",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "build": "echo EB RUN static build ready"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "eb-run",
+    "fitness",
+    "running",
+    "walking",
+    "cycling",
+    "pwa"
+  ],
+  "license": "UNLICENSED"
+}
