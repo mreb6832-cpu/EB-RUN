@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080810">
+    <title>Live Map | EB RUN</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/map.css">
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+<body>
+
+<header class="map-header">
+    <a href="dashboard.html" class="map-logo">EB RUN</a>
+    <a href="dashboard.html" class="back-link">← Dashboard</a>
+</header>
+
+<main class="map-page">
+
+    <section class="map-heading">
+        <div>
+            <p class="map-label">EXPLORE YOUR WORLD</p>
+            <h1>Live <span>GPS Map</span></h1>
+            <p>Track your movement and explore your route.</p>
+        </div>
+        <div class="gps-status" id="gps-status">
+            GPS Not Connected
+        </div>
+    </section>
+
+    <section class="map-container">
+        <div id="eb-run-map"></div>
+
+        <button id="locate-me" class="map-location-button">
+            ◎ My Location
+        </button>
+    </section>
+
+    <section class="map-information">
+        <div class="map-info-card">
+            <span>Distance</span>
+            <strong id="map-distance">0.00 km</strong>
+        </div>
+
+        <div class="map-info-card">
+            <span>GPS Accuracy</span>
+            <strong id="map-accuracy">--</strong>
+        </div>
+
+        <div class="map-info-card">
+            <span>Route Points</span>
+            <strong id="map-points">0</strong>
+        </div>
+    </section>
+
+    <section class="map-controls">
+        <button id="start-map-tracking" class="map-start">
+            Start Tracking
+        </button>
+
+        <button id="stop-map-tracking" class="map-stop" disabled>
+            Stop Tracking
+        </button>
+
+        <button id="clear-map-route" class="map-clear">
+            Clear Route
+        </button>
+    </section>
+
+    <p class="map-attribution">
+        Map data © OpenStreetMap contributors
+    </p>
+
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/app.js"></script>
+<script src="js/gps.js"></script>
+<script src="js/map.js"></script>
+<script src="js/map-page.js"></script>
+
+</body>
+</html>
