@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Community | EB RUN</title>
+  <meta name="theme-color" content="#080810">
+  <meta name="description" content="Share your fitness journey with the EB RUN community.">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/community.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">EB <span>RUN</span></a>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="activity.html">Activities</a>
+      <a href="map.html">Live Map</a>
+      <a href="statistics.html">Statistics</a>
+      <a href="community.html" class="active">Community</a>
+      <a href="friends.html">Friends</a>
+      <a href="challenges.html">Challenges</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="coach.html">AI Coach</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+
+    <button type="button" data-logout>Log out</button>
+  </aside>
+
+  <main class="dashboard-main">
+
+    <header class="dashboard-header">
+      <div>
+        <p class="eyebrow">EB RUN NETWORK</p>
+        <h1>Community</h1>
+        <p>Share your progress, encourage others and keep moving forward.</p>
+      </div>
+    </header>
+
+    <section class="community-create">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR VOICE MATTERS</p>
+          <h2>Create a post</h2>
+        </div>
+      </div>
+
+      <form data-post-form>
+        <label for="post-content">What's happening on your fitness journey?</label>
+
+        <textarea
+          id="post-content"
+          name="post-content"
+          rows="4"
+          maxlength="2000"
+          placeholder="Share your latest run, achievement or motivation..."
+          required
+        ></textarea>
+
+        <div class="community-form-footer">
+          <small>Be positive. Inspire the community.</small>
+          <button type="submit" class="btn btn-primary">
+            Share Post
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="community-feed">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CONNECT & INSPIRE</p>
+          <h2>Community Feed</h2>
+        </div>
+      </div>
+
+      <div data-community-posts>
+        <div class="empty-state">
+          <h3>Loading community...</h3>
+          <p>Discover what other EB RUN members are sharing.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="dashboard-footer">
+      <p>© <span id="currentYear"></span> EB RUN. Keep moving forward.</p>
+    </footer>
+
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/community.js"></script>
+
+<script>
+  const yearElement = document.getElementById("currentYear");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+</script>
+
+</body>
+</html>
